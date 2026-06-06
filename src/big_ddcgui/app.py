@@ -3,9 +3,10 @@
 from __future__ import annotations
 
 import sys
-
+import os
 import gi
 
+os.environ.setdefault("GSK_RENDERER", "cairo")
 gi.require_version("Gtk", "4.0")
 gi.require_version("Adw", "1")
 from gi.repository import Adw, Gio  # noqa: E402
