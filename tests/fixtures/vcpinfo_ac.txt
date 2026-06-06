@@ -1,0 +1,5 @@
+VCP code AC: Horizontal frequency
+   Horizontal sync signal frequency as determined by the display
+   MCCS versions: 2.0, 2.1, 3.0, 2.2
+   ddcutil feature subsets:
+   Attributes: Read Only, Continuous (complex)

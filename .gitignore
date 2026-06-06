@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# build artifacts
+build/
+dist/
+*.whl
+*.egg-info/
+
+# makepkg build artifacts
+pkgbuild/pkg/
+pkgbuild/src/
+*.pkg.tar.*
+*.log
+
+# nix / direnv
+result
+result-*
+.direnv/

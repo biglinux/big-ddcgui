@@ -1,0 +1,12 @@
+Getting data for non-table VCP code 0x10 - Brightness:
+Raw value: opcode=0x10, mh=0x00, ml=0x64, sh=0x00, sl=0x18, max_val=100 (0x0064), cur_val=24 (0x0018)
+VCP code 0x10 (Brightness                    ): current value =    24, max value =   100
+Getting data for non-table VCP code 0x60 - Input Source:
+Raw value: opcode=0x60, mh=0x00, ml=0x12, sh=0x00, sl=0x10, max_val=18 (0x0012), cur_val=16 (0x0010)
+Getting data for non-table VCP code 0xca - OSD:
+Raw value: opcode=0xca, mh=0x00, ml=0x02, sh=0x00, sl=0x02, max_val=2 (0x0002), cur_val=2 (0x0002)
+Getting data for non-table VCP code 0xe1 - Manufacturer Specific:
+Raw value: opcode=0xe1, mh=0x00, ml=0x03, sh=0x00, sl=0x00, max_val=3 (0x0003), cur_val=0 (0x0000)
+VCP code 0xe5 (Manufacturer Specific): Unsupported feature code
+Getting data for non-table VCP code 0xfc - Manufacturer Specific:
+Raw value: opcode=0xfc, mh=0x00, ml=0x64, sh=0x00, sl=0x32, max_val=100 (0x0064), cur_val=50 (0x0032)

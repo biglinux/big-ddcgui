@@ -1,0 +1,2721 @@
+# Brazilian Portuguese translation for big-ddcgui.
+# Copyright (C) 2026 BigLinux Team
+# This file is distributed under the same license as the big-ddcgui package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: big-ddcgui\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-06-06 11:15-0300\n"
+"PO-Revision-Date: 2026-06-06 09:00-0300\n"
+"Last-Translator: BigLinux Team <contato@biglinux.com.br>\n"
+"Language-Team: Brazilian Portuguese\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#. Section labels are kept as stable English identifiers (dict keys + ORDER)
+#. and
+#. marked with N_ so xgettext extracts them; the UI translates each with _()
+#. at
+#. render time (see window._render).
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/categories.py:11
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/categories.py:11
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/categories.py:11
+msgid "Brightness & Contrast"
+msgstr "Brilho e contraste"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/categories.py:12
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/categories.py:12
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/categories.py:12
+msgid "Color"
+msgstr "Cor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/categories.py:13
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/categories.py:13
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/categories.py:13
+msgid "Image & Mode"
+msgstr "Imagem e modo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/categories.py:14
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/categories.py:14
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/categories.py:14
+msgid "Geometry"
+msgstr "Geometria"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/categories.py:15
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/categories.py:15
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/categories.py:15
+msgid "Input"
+msgstr "Entrada"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/categories.py:16
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/categories.py:16
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/categories.py:16
+msgid "Power"
+msgstr "Energia"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/categories.py:17
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/categories.py:17
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/categories.py:17
+msgid "Audio"
+msgstr "Áudio"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/categories.py:18
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/categories.py:18
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/categories.py:18
+msgid "On-Screen Display"
+msgstr "Menu na tela (OSD)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/categories.py:19
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/categories.py:19
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/categories.py:19
+msgid "Actions"
+msgstr "Ações"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/categories.py:20
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/categories.py:20
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/categories.py:20
+msgid "Manufacturer-specific features"
+msgstr "Funcionalidades específicas do fabricante"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/categories.py:21
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/categories.py:21
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/categories.py:21
+msgid "Monitor Info"
+msgstr "Informações do monitor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/categories.py:22
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/categories.py:22
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/categories.py:22
+msgid "Other"
+msgstr "Outros"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:14
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:14
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:14
+msgid "6 axis hue control: Blue"
+msgstr "Controle de matiz de 6 eixos: Azul"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:15
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:15
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:15
+msgid "6 axis hue control: Cyan"
+msgstr "Controle de matiz de 6 eixos: Ciano"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:16
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:16
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:16
+msgid "6 axis hue control: Green"
+msgstr "Controle de matiz de 6 eixos: Verde"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:17
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:17
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:17
+msgid "6 axis hue control: Magenta"
+msgstr "Controle de matiz de 6 eixos: Magenta"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:18
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:18
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:18
+msgid "6 axis hue control: Red"
+msgstr "Controle de matiz de 6 eixos: Vermelho"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:19
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:19
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:19
+msgid "6 axis hue control: Yellow"
+msgstr "Controle de matiz de 6 eixos: Amarelo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:20
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:20
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:20
+msgid "6 axis saturation: Blue"
+msgstr "Saturação de 6 eixos: Azul"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:21
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:21
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:21
+msgid "6 axis saturation: Cyan"
+msgstr "Saturação de 6 eixos: Ciano"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:22
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:22
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:22
+msgid "6 axis saturation: Green"
+msgstr "Saturação de 6 eixos: Verde"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:23
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:23
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:23
+msgid "6 axis saturation: Magenta"
+msgstr "Saturação de 6 eixos: Magenta"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:24
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:24
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:24
+msgid "6 axis saturation: Red"
+msgstr "Saturação de 6 eixos: Vermelho"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:25
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:25
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:25
+msgid "6 axis saturation: Yellow"
+msgstr "Saturação de 6 eixos: Amarelo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:26
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:26
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:26
+msgid "Active control"
+msgstr "Controle ativo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:27
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:27
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:27
+msgid "Adjust Focal Plane"
+msgstr "Ajustar plano focal"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:28
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:28
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:28
+msgid "Adjust Zoom"
+msgstr "Ajustar zoom"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:29
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:29
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:29
+msgid "Ambient light sensor"
+msgstr "Sensor de luz ambiente"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:30
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:30
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:30
+msgid "Application enable key"
+msgstr "Tecla de ativação de aplicativo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:31
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:31
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:31
+msgid "Asset Tag"
+msgstr "Etiqueta de patrimônio"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:32
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:32
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:32
+msgid "Audio Balance L/R"
+msgstr "Balanço de áudio E/D"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:33
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:33
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:33
+msgid "Audio Bass"
+msgstr "Graves do áudio"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:34
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:34
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:34
+msgid "Audio Processor Mode"
+msgstr "Modo do processador de áudio"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:35
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:35
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:35
+msgid "Audio Treble"
+msgstr "Agudos do áudio"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:36
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:36
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:36
+msgid "Audio mute/Screen blank"
+msgstr "Mudo do áudio/Tela em branco"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:37
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:37
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:37
+msgid "Audio speaker volume"
+msgstr "Volume do alto-falante"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:38
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:38
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:38
+msgid "Audio: Microphone Volume"
+msgstr "Áudio: volume do microfone"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:39
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:39
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:39
+msgid "Auto color setup"
+msgstr "Configuração automática de cor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:40
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:40
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:40
+msgid "Auto setup"
+msgstr "Configuração automática"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:41
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:41
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:41
+msgid "Auto setup on/off"
+msgstr "Configuração automática ligada/desligada"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:42
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:42
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:42
+msgid "Auxiliary display data"
+msgstr "Dados do visor auxiliar"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:43
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:43
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:43
+msgid "Auxiliary display size"
+msgstr "Tamanho do visor auxiliar"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:44
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:44
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:44
+msgid "Auxiliary power output"
+msgstr "Saída de energia auxiliar"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:45
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:45
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:45
+msgid "Backlight Level: Blue"
+msgstr "Nível da luz de fundo: Azul"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:46
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:46
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:46
+msgid "Backlight Level: Green"
+msgstr "Nível da luz de fundo: Verde"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:47
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:47
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:47
+msgid "Backlight Level: Red"
+msgstr "Nível da luz de fundo: Vermelho"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:48
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:48
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:48
+msgid "Backlight Level: White"
+msgstr "Nível da luz de fundo: Branco"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:49
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:49
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:49
+msgid "Backlight control"
+msgstr "Controle da luz de fundo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:50
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:50
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:50
+msgid "Block LUT operation"
+msgstr "Operação de bloco da LUT"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:51
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:51
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:51
+msgid "Body CRC error count"
+msgstr "Contagem de erros CRC do corpo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:52
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:52
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:52
+msgid "Bottom Corner Flare"
+msgstr "Distorção do canto inferior"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:53
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:53
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:53
+msgid "Bottom Corner Hook"
+msgstr "Gancho do canto inferior"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:54
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:54
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:54
+msgid "Brightness"
+msgstr "Brilho"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:55
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:55
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:55
+msgid "Change the selected window"
+msgstr "Alterar a janela selecionada"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:56
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:56
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:56
+msgid "Client ID"
+msgstr "ID do cliente"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:57
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:57
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:57
+msgid "Clock"
+msgstr "Clock"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:58
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:58
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:58
+msgid "Clock phase"
+msgstr "Fase do clock"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:59
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:59
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:59
+msgid "Color Saturation"
+msgstr "Saturação de cor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:60
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:60
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:60
+msgid "Color temperature increment"
+msgstr "Incremento de temperatura de cor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:61
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:61
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:61
+msgid "Color temperature request"
+msgstr "Temperatura de cor solicitada"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:62
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:62
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:62
+msgid "Contrast"
+msgstr "Contraste"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:63
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:63
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:63
+msgid "Degauss"
+msgstr "Desmagnetizar"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:64
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:64
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:64
+msgid "Display Identification Operation"
+msgstr "Operação de identificação do monitor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:65
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:65
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:65
+msgid "Display Mode"
+msgstr "Modo de exibição"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:66
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:66
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:66
+msgid "Display Scaling"
+msgstr "Escala de exibição"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:67
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:67
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:67
+msgid "Display controller type"
+msgstr "Tipo de controlador do monitor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:68
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:68
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:68
+msgid "Display descriptor length"
+msgstr "Comprimento do descritor do monitor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:69
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:69
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:69
+msgid "Display firmware level"
+msgstr "Versão do firmware do monitor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:70
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:70
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:70
+msgid "Display technology type"
+msgstr "Tipo de tecnologia do monitor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:71
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:71
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:71
+msgid "Display usage time"
+msgstr "Tempo de uso do monitor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:72
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:72
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:72
+msgid "Enable display of 'display descriptor'"
+msgstr "Ativar exibição do 'descritor do monitor'"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:73
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:73
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:73
+msgid "Flat panel sub-pixel layout"
+msgstr "Layout de subpixel do painel plano"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:74
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:74
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:74
+msgid "Flesh tone enhancement"
+msgstr "Realce de tons de pele"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:75
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:75
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:75
+msgid "Focus"
+msgstr "Foco"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:76
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:76
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:76
+msgid "Gamma"
+msgstr "Gama"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:77
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:77
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:77
+msgid "Gray scale expansion"
+msgstr "Expansão da escala de cinza"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:78
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:78
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:78
+msgid "Header error count"
+msgstr "Contagem de erros de cabeçalho"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:79
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:79
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:79
+msgid "Horizontal Convergence M/G"
+msgstr "Convergência horizontal M/G"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:80
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:80
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:80
+msgid "Horizontal Convergence R/B"
+msgstr "Convergência horizontal R/B"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:81
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:81
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:81
+msgid "Horizontal Keystone"
+msgstr "Distorção trapezoidal horizontal"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:82
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:82
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:82
+msgid "Horizontal Linearity"
+msgstr "Linearidade horizontal"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:83
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:83
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:83
+msgid "Horizontal Linearity Balance"
+msgstr "Equilíbrio de linearidade horizontal"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:84
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:84
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:84
+msgid "Horizontal Mirror (Flip)"
+msgstr "Espelhamento horizontal (inverter)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:85
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:85
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:85
+msgid "Horizontal Moire"
+msgstr "Moiré horizontal"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:86
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:86
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:86
+msgid "Horizontal Parallelogram"
+msgstr "Paralelogramo horizontal"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:87
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:87
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:87
+msgid "Horizontal Pincushion"
+msgstr "Almofada horizontal"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:88
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:88
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:88
+msgid "Horizontal Pincushion Balance"
+msgstr "Equilíbrio de almofada horizontal"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:89
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:89
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:89
+msgid "Horizontal Position (Phase)"
+msgstr "Posição horizontal (fase)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:90
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:90
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:90
+msgid "Horizontal Size"
+msgstr "Tamanho horizontal"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:91
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:91
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:91
+msgid "Horizontal frequency"
+msgstr "Frequência horizontal"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:92
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:92
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:92
+msgid "Hue"
+msgstr "Matiz"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:93
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:93
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:93
+msgid "Image Mode"
+msgstr "Modo de imagem"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:94
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:94
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:94
+msgid "Input Source"
+msgstr "Fonte de entrada"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:95
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:95
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:95
+msgid "Keystone"
+msgstr "Distorção trapezoidal"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:96
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:96
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:96
+msgid "LUT Size"
+msgstr "Tamanho da LUT"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:97
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:97
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:97
+msgid "Link control"
+msgstr "Controle de link"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:98
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:98
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:98
+msgid "Monitor X origin"
+msgstr "Origem X do monitor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:99
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:99
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:99
+msgid "Monitor Y origin"
+msgstr "Origem Y do monitor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:100
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:100
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:100
+msgid "Monitor status"
+msgstr "Status do monitor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:101
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:101
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:101
+msgid "New control value"
+msgstr "Novo valor de controle"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:102
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:102
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:102
+msgid "OSD Language"
+msgstr "Idioma do OSD"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:103
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:103
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:103
+msgid "OSD/Button Control"
+msgstr "Controle de OSD/botões"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:104
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:104
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:104
+msgid "Output select"
+msgstr "Seleção de saída"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:105
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:105
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:105
+msgid "Packet count"
+msgstr "Contagem de pacotes"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:106
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:106
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:106
+msgid "Performance Preservation"
+msgstr "Preservação de desempenho"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:107
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:107
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:107
+msgid "Power mode"
+msgstr "Modo de energia"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:108
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:108
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:108
+msgid "Remote Procedure Call"
+msgstr "Chamada de procedimento remoto"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:109
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:109
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:109
+msgid "Restore color defaults"
+msgstr "Restaurar padrões de cor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:110
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:110
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:110
+msgid "Restore factory TV defaults"
+msgstr "Restaurar padrões de fábrica da TV"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:111
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:111
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:111
+msgid "Restore factory brightness/contrast defaults"
+msgstr "Restaurar padrões de fábrica de brilho/contraste"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:112
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:110
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:684
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:112
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:106
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:583
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:112
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:106
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:583
+msgid "Restore factory defaults"
+msgstr "Restaurar padrões de fábrica"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:113
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:113
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:113
+msgid "Restore factory geometry defaults"
+msgstr "Restaurar padrões de fábrica de geometria"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:114
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:114
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:114
+msgid "Rotation"
+msgstr "Rotação"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:115
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:115
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:115
+msgid "Scan mode"
+msgstr "Modo de varredura"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:116
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:116
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:116
+msgid "Scratch Pad"
+msgstr "Bloco de rascunho"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:117
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:117
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:117
+msgid "Screen Orientation"
+msgstr "Orientação da tela"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:118
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:118
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:118
+msgid "Select color preset"
+msgstr "Selecionar predefinição de cor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:119
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:119
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:119
+msgid "Settings"
+msgstr "Configurações"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:120
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:120
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:120
+msgid "Sharpness"
+msgstr "Nitidez"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:121
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:121
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:121
+msgid "Single point LUT operation"
+msgstr "Operação de ponto único da LUT"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:122
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:122
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:122
+msgid "Soft controls"
+msgstr "Controles por software"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:123
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:123
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:123
+msgid "Source Timing Mode"
+msgstr "Modo de temporização da fonte"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:124
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:124
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:124
+msgid "Speaker Select"
+msgstr "Seleção de alto-falante"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:125
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:125
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:125
+msgid "Status Indicators"
+msgstr "Indicadores de status"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:126
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:126
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:126
+msgid "Stereo video mode"
+msgstr "Modo de vídeo estéreo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:127
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:127
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:127
+msgid "TV Black level/Luminesence"
+msgstr "Nível de preto/luminância da TV"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:128
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:128
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:128
+msgid "TV Channel Up/Down"
+msgstr "Canal de TV acima/abaixo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:129
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:129
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:129
+msgid "TV Contrast"
+msgstr "Contraste da TV"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:130
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:130
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:130
+msgid "TV Sharpness"
+msgstr "Nitidez da TV"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:131
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:131
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:131
+msgid "Top Corner Flare"
+msgstr "Distorção do canto superior"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:132
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:132
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:132
+msgid "Top Corner Hook"
+msgstr "Gancho do canto superior"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:133
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:133
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:133
+msgid "Transmit display descriptor"
+msgstr "Transmitir descritor do monitor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:134
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:134
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:134
+msgid "Trapezoid"
+msgstr "Trapézio"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:135
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:135
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:135
+msgid "User color vision compensation"
+msgstr "Compensação de visão de cores do usuário"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:136
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:136
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:136
+msgid "VCP Version"
+msgstr "Versão do VCP"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:137
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:137
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:137
+msgid "Velocity Scan Modulation"
+msgstr "Modulação de varredura por velocidade"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:138
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:138
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:138
+msgid "Vertical Convergence M/G"
+msgstr "Convergência vertical M/G"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:139
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:139
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:139
+msgid "Vertical Convergence R/B"
+msgstr "Convergência vertical R/B"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:140
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:140
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:140
+msgid "Vertical Keystone"
+msgstr "Distorção trapezoidal vertical"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:141
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:141
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:141
+msgid "Vertical Linearity"
+msgstr "Linearidade vertical"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:142
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:142
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:142
+msgid "Vertical Linearity Balance"
+msgstr "Equilíbrio de linearidade vertical"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:143
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:143
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:143
+msgid "Vertical Mirror (Flip)"
+msgstr "Espelhamento vertical (inverter)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:144
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:144
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:144
+msgid "Vertical Moire"
+msgstr "Moiré vertical"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:145
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:145
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:145
+msgid "Vertical Parallelogram"
+msgstr "Paralelogramo vertical"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:146
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:146
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:146
+msgid "Vertical Pincushion"
+msgstr "Almofada vertical"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:147
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:147
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:147
+msgid "Vertical Pincushion Balance"
+msgstr "Equilíbrio de almofada vertical"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:148
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:148
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:148
+msgid "Vertical Position (Phase)"
+msgstr "Posição vertical (fase)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:149
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:149
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:149
+msgid "Vertical Size"
+msgstr "Tamanho vertical"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:150
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:150
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:150
+msgid "Vertical frequency"
+msgstr "Frequência vertical"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:151
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:151
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:151
+msgid "Video black level: Blue"
+msgstr "Nível de preto de vídeo: Azul"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:152
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:152
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:152
+msgid "Video black level: Green"
+msgstr "Nível de preto de vídeo: Verde"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:153
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:153
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:153
+msgid "Video black level: Red"
+msgstr "Nível de preto de vídeo: Vermelho"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:154
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:154
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:154
+msgid "Video gain: Blue"
+msgstr "Ganho de vídeo: Azul"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:155
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:155
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:155
+msgid "Video gain: Green"
+msgstr "Ganho de vídeo: Verde"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:156
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:156
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:156
+msgid "Video gain: Red"
+msgstr "Ganho de vídeo: Vermelho"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:157
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:157
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:157
+msgid "Window Position(BR_X)"
+msgstr "Posição da janela (BR_X)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:158
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:158
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:158
+msgid "Window Position(BR_Y)"
+msgstr "Posição da janela (BR_Y)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:159
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:159
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:159
+msgid "Window Position(TL_X)"
+msgstr "Posição da janela (TL_X)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:160
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:160
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:160
+msgid "Window Position(TL_Y)"
+msgstr "Posição da janela (TL_Y)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:161
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:161
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:161
+msgid "Window background"
+msgstr "Fundo da janela"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:162
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:162
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:162
+msgid "Window control on/off"
+msgstr "Controle de janela ligado/desligado"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:163
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:163
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:163
+msgid "Window mask control"
+msgstr "Controle de máscara de janela"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:167
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:167
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:167
+msgid "0 degrees"
+msgstr "0 graus"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:168
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:168
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:168
+msgid "10000 K"
+msgstr "10000 K"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:169
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:169
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:169
+msgid "11500 K"
+msgstr "11500 K"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:170
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:170
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:170
+msgid "180 degrees"
+msgstr "180 graus"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:171
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:171
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:171
+msgid "270 degrees"
+msgstr "270 graus"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:172
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:172
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:172
+msgid "4000 K"
+msgstr "4000 K"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:173
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:173
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:173
+msgid "5000 K"
+msgstr "5000 K"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:174
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:174
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:174
+msgid "6500 K"
+msgstr "6500 K"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:175
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:175
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:175
+msgid "7500 K"
+msgstr "7500 K"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:176
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:176
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:176
+msgid "8200 K"
+msgstr "8200 K"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:177
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:177
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:177
+msgid "90 degrees"
+msgstr "90 graus"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:178
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:178
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:178
+msgid "9300 K"
+msgstr "9300 K"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:179
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:179
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:179
+msgid "Analog video (R/G/B) 1"
+msgstr "Vídeo analógico (R/G/B) 1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:180
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:180
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:180
+msgid "Analog video (R/G/B) 2"
+msgstr "Vídeo analógico (R/G/B) 2"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:181
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:181
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:181
+msgid "Analogix"
+msgstr "Analogix"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:182
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:182
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:182
+msgid "Arabic"
+msgstr "Árabe"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:183
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:183
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:183
+msgid "Auto setup not active"
+msgstr "Configuração automática inativa"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:184
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:184
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:184
+msgid "Blue/Green/Red horizontal stripe"
+msgstr "Faixa horizontal azul/verde/vermelho"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:185
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:185
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:185
+msgid "Blue/Green/Red vertical stripe"
+msgstr "Faixa vertical azul/verde/vermelho"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:186
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:186
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:186
+msgid "Bulgarian"
+msgstr "Búlgaro"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:187
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:187
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:187
+msgid "Button 1 active"
+msgstr "Botão 1 ativo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:188
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:188
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:188
+msgid "Button 2 active"
+msgstr "Botão 2 ativo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:189
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:189
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:189
+msgid "Button 3 active"
+msgstr "Botão 3 ativo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:190
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:190
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:190
+msgid "Button 4 active"
+msgstr "Botão 4 ativo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:191
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:191
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:191
+msgid "Button 5 active"
+msgstr "Botão 5 ativo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:192
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:192
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:192
+msgid "Button 6 active"
+msgstr "Botão 6 ativo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:193
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:193
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:193
+msgid "Button 7 active"
+msgstr "Botão 7 ativo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:194
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:194
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:194
+msgid "CRT (aperture grill)"
+msgstr "CRT (grade de abertura)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:195
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:195
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:195
+msgid "CRT (shadow mask)"
+msgstr "CRT (máscara de sombra)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:196
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:196
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:196
+msgid "Center/Subwoofer"
+msgstr "Central/Subwoofer"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:197
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:197
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:197
+msgid "Chinese (simplified / Kantai)"
+msgstr "Chinês (simplificado)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:198
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:198
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:198
+msgid "Chinese (traditional, Hantai)"
+msgstr "Chinês (tradicional)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:199
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:199
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:199
+msgid "Chrontel"
+msgstr "Chrontel"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:200
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:200
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:200
+msgid "Component video (YPrPb/YCrCb) 1"
+msgstr "Vídeo componente (YPrPb/YCrCb) 1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:201
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:201
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:201
+msgid "Component video (YPrPb/YCrCb) 2"
+msgstr "Vídeo componente (YPrPb/YCrCb) 2"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:202
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:202
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:202
+msgid "Component video (YPrPb/YCrCb) 3"
+msgstr "Vídeo componente (YPrPb/YCrCb) 3"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:203
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:203
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:203
+msgid "Composite video 1"
+msgstr "Vídeo composto 1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:204
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:204
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:204
+msgid "Composite video 2"
+msgstr "Vídeo composto 2"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:205
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:205
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:205
+msgid "Conexant"
+msgstr "Conexant"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:206
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:206
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:206
+msgid "Croatian"
+msgstr "Croata"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:207
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:207
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:207
+msgid "Czech"
+msgstr "Tcheco"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:208
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:208
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:208
+msgid "DPM: Off, DPMS: Off"
+msgstr "DPM: Desligado, DPMS: Desligado"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:209
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:209
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:209
+msgid "DPM: Off, DPMS: Standby"
+msgstr "DPM: Desligado, DPMS: Espera"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:210
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:210
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:210
+msgid "DPM: Off, DPMS: Suspend"
+msgstr "DPM: Desligado, DPMS: Suspender"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:211
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:211
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:211
+msgid "DPM: On,  DPMS: Off"
+msgstr "DPM: Ligado, DPMS: Desligado"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:212
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:212
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:212
+msgid "DVI-1"
+msgstr "DVI-1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:213
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:213
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:213
+msgid "DVI-2"
+msgstr "DVI-2"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:214
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:214
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:214
+msgid "Danish"
+msgstr "Dinamarquês"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:215
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:215
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:215
+msgid "Decrement channel"
+msgstr "Diminuir canal"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:216
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:216
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:216
+msgid "Delta (triad)"
+msgstr "Delta (tríade)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:217
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:217
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:217
+msgid "Demonstration"
+msgstr "Demonstração"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:218
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:218
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:218
+msgid "Digital video (TDMS) 1"
+msgstr "Vídeo digital (TDMS) 1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:219
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:219
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:219
+msgid "Digital video (TDMS) 22"
+msgstr "Vídeo digital (TDMS) 22"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:220
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:220
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:220
+msgid "Disable auxiliary power"
+msgstr "Desativar energia auxiliar"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:221
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:221
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:221
+msgid "Disabled"
+msgstr "Desativado"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:222
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:222
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:222
+msgid "Display Native"
+msgstr "Nativo do monitor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:223
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:223
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:223
+msgid "Display cannot supply orientation"
+msgstr "O monitor não pode fornecer a orientação"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:224
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:224
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:224
+msgid "Display cannot supply this information"
+msgstr "O monitor não pode fornecer esta informação"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:225
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:225
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:225
+msgid "DisplayPort-1"
+msgstr "DisplayPort-1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:226
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:226
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:226
+msgid "DisplayPort-2"
+msgstr "DisplayPort-2"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:227
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:227
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:227
+msgid "Dolby 2.0"
+msgstr "Dolby 2.0"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:228
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:228
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:228
+msgid "Dolby 2.1"
+msgstr "Dolby 2.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:229
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:229
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:229
+msgid "Dolby 3.1"
+msgstr "Dolby 3.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:230
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:230
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:230
+msgid "Dolby 4.1"
+msgstr "Dolby 4.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:231
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:231
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:231
+msgid "Dolby 5.1"
+msgstr "Dolby 5.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:232
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:232
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:232
+msgid "Dolby 6.1"
+msgstr "Dolby 6.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:233
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:233
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:233
+msgid "Dolby 7.1"
+msgstr "Dolby 7.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:234
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:234
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:234
+msgid "Dutch"
+msgstr "Holandês"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:235
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:235
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:235
+msgid "Dynamic contrast"
+msgstr "Contraste dinâmico"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:236
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:236
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:236
+msgid "EL"
+msgstr "EL"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:237
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:237
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:237
+msgid "Enable Auxiliary power"
+msgstr "Ativar energia auxiliar"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:238
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:238
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:238
+msgid "Enable continuous/periodic auto setup"
+msgstr "Ativar configuração automática contínua/periódica"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:239
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:239
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:239
+msgid "Enabled"
+msgstr "Ativado"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:240
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:240
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:240
+msgid "English"
+msgstr "Inglês"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:241
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:241
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:241
+msgid "Estonian"
+msgstr "Estoniano"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:242
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:242
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:242
+msgid "Filter function 1"
+msgstr "Função de filtro 1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:243
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:243
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:243
+msgid "Filter function 2"
+msgstr "Função de filtro 2"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:244
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:244
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:244
+msgid "Filter function 3"
+msgstr "Função de filtro 3"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:245
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:245
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:245
+msgid "Filter function 4"
+msgstr "Função de filtro 4"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:246
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:246
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:246
+msgid "Finnish"
+msgstr "Finlandês"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:247
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:247
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:247
+msgid "French"
+msgstr "Francês"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:248
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:248
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:248
+msgid "Front L/R"
+msgstr "Frontal E/D"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:249
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:249
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:249
+msgid "Full display image area selected except active windows"
+msgstr "Toda a área de imagem selecionada, exceto janelas ativas"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:250
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:250
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:250
+msgid "Full mode"
+msgstr "Modo completo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:251
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:251
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:251
+msgid "Games"
+msgstr "Jogos"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:252
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:252
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:252
+msgid "Genesis"
+msgstr "Genesis"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:253
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:253
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:253
+msgid "German"
+msgstr "Alemão"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:254
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:254
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:254
+msgid "Greek"
+msgstr "Grego"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:255
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:255
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:255
+msgid "HDMI-1"
+msgstr "HDMI-1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:256
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:256
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:256
+msgid "HDMI-2"
+msgstr "HDMI-2"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:257
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:257
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:257
+msgid "Hebrew"
+msgstr "Hebraico"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:258
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:258
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:258
+msgid "Hindi"
+msgstr "Híndi"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:259
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:259
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:259
+msgid "Hungarian"
+msgstr "Húngaro"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:260
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:260
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:260
+msgid "IDT"
+msgstr "IDT"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:261
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:261
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:261
+msgid "Increment channel"
+msgstr "Aumentar canal"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:262
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:262
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:262
+msgid "Italian"
+msgstr "Italiano"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:263
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:263
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:263
+msgid "Japanese"
+msgstr "Japonês"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:264
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:264
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:264
+msgid "Korean"
+msgstr "Coreano"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:265
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:265
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:265
+msgid "LCD (active matrix)"
+msgstr "LCD (matriz ativa)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:266
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:266
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:266
+msgid "LCos"
+msgstr "LCos"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:267
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:267
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:267
+msgid "Latvian"
+msgstr "Letão"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:268
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:268
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:268
+msgid "Linear expansion (compression) on h and v axes"
+msgstr "Expansão linear (compressão) nos eixos h e v"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:269
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:269
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:269
+msgid "Linear expansion (compression) on horizontal axis"
+msgstr "Expansão linear (compressão) no eixo horizontal"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:270
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:270
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:270
+msgid "Lithuanian"
+msgstr "Lituano"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:271
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:271
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:271
+msgid "MEM"
+msgstr "MEM"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:272
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:272
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:272
+msgid "Macronix"
+msgstr "Macronix"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:273
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:273
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:273
+msgid "Max horizontal image with aspect ratio distortion"
+msgstr "Imagem horizontal máxima com distorção de proporção"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:274
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:274
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:274
+msgid "Max horizontal image, no aspect ratio distortion"
+msgstr "Imagem horizontal máxima, sem distorção de proporção"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:275
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:275
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:275
+msgid "Max image, no aspect ration distortion"
+msgstr "Imagem máxima, sem distorção de proporção"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:276
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:276
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:276
+msgid "Max vertical image with aspect ratio distortion"
+msgstr "Imagem vertical máxima com distorção de proporção"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:277
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:277
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:277
+msgid "Max vertical image, no aspect ratio distortion"
+msgstr "Imagem vertical máxima, sem distorção de proporção"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:278
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:278
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:278
+msgid "Micros"
+msgstr "Micros"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:279
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:279
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:279
+msgid "Mirrored horizontally mode"
+msgstr "Modo espelhado horizontalmente"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:280
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:280
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:280
+msgid "Mirrored vertically mode"
+msgstr "Modo espelhado verticalmente"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:281
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:281
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:281
+msgid "Mixed"
+msgstr "Misto"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:282
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:282
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:282
+msgid "Mono"
+msgstr "Mono"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:283
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:283
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:283
+msgid "Mosaic"
+msgstr "Mosaico"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:284
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:284
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:284
+msgid "Movie"
+msgstr "Filme"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:285
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:285
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:285
+msgid "Mstar"
+msgstr "Mstar"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:286
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:286
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:286
+msgid "Mute the audio"
+msgstr "Silenciar o áudio"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:287
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:287
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:287
+msgid "Myson"
+msgstr "Myson"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:288
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:288
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:288
+msgid "NXP Semiconductors"
+msgstr "NXP Semiconductors"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:289
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:289
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:289
+msgid "No button active"
+msgstr "Nenhum botão ativo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:290
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:290
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:290
+msgid "No effect"
+msgstr "Sem efeito"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:291
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:291
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:291
+msgid "No new control values"
+msgstr "Nenhum novo valor de controle"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:292
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:292
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:292
+msgid "No scaling"
+msgstr "Sem escala"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:293
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:293
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:293
+msgid "No user controls are present"
+msgstr "Nenhum controle de usuário presente"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:294
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:294
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:294
+msgid "Non-linear expansion"
+msgstr "Expansão não linear"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:295
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:295
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:295
+msgid "Normal mode"
+msgstr "Modo normal"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:296
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:296
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:296
+msgid "Normal operation"
+msgstr "Operação normal"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:297
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:297
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:297
+msgid "Norwegian"
+msgstr "Norueguês"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:298
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:298
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:298
+msgid "Not defined - a manufacturer designed controller"
+msgstr "Não definido - controlador projetado pelo fabricante"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:299
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:299
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:299
+msgid "Novatek"
+msgstr "Novatek"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:300
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:300
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:300
+msgid "OLED"
+msgstr "OLED"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:301
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:301
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:301
+msgid "OSD Disabled"
+msgstr "OSD desativado"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:302
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:302
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:302
+msgid "OSD Enabled"
+msgstr "OSD ativado"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:303
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:303
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:303
+msgid "Off"
+msgstr "Desligado"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:304
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:304
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:304
+msgid "On"
+msgstr "Ligado"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:305
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:305
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:305
+msgid "One or more new control values have been saved"
+msgstr "Um ou mais novos valores de controle foram salvos"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:306
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:306
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:306
+msgid "Overscan"
+msgstr "Overscan"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:307
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:307
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:307
+msgid "Parade Technologies"
+msgstr "Parade Technologies"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:308
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:308
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:308
+msgid "Performing auto setup"
+msgstr "Executando configuração automática"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:309
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:309
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:309
+msgid "Phillips"
+msgstr "Phillips"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:310
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:310
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:310
+msgid "PixelWorks"
+msgstr "PixelWorks"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:311
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:311
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:311
+msgid "Plasma"
+msgstr "Plasma"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:312
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:312
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:312
+msgid "Polish"
+msgstr "Polonês"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:313
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:313
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:313
+msgid "Portuguese (Brazil)"
+msgstr "Português (Brasil)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:314
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:314
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:314
+msgid "Portuguese (Portugal)"
+msgstr "Português (Portugal)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:315
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:315
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:315
+msgid "Productivity"
+msgstr "Produtividade"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:316
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:316
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:316
+msgid "Professional (all signal processing disabled)"
+msgstr "Profissional (todo processamento de sinal desativado)"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:317
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:317
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:317
+msgid "Quad pixel, red at bottom left"
+msgstr "Quad pixel, vermelho no canto inferior esquerdo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:318
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:318
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:318
+msgid "Quad pixel, red at top left"
+msgstr "Quad pixel, vermelho no canto superior esquerdo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:319
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:319
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:319
+msgid "Quantum Data"
+msgstr "Quantum Data"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:320
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:320
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:320
+msgid "RealTek"
+msgstr "RealTek"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:321
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:321
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:321
+msgid "Rear L/R"
+msgstr "Traseiro E/D"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:322
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:322
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:322
+msgid "Red/Green/Blue horizontal stripe"
+msgstr "Faixa horizontal vermelho/verde/azul"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:323
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:323
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:323
+msgid "Red/Green/Blue vertical stripe"
+msgstr "Faixa vertical vermelho/verde/azul"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:324
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:324
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:324
+msgid "Reserved value, must be ignored"
+msgstr "Valor reservado, deve ser ignorado"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:325
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:325
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:325
+msgid "Restore factory defaults for current mode"
+msgstr "Restaurar padrões de fábrica do modo atual"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:326
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:326
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:326
+msgid "Romanian"
+msgstr "Romeno"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:327
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:327
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:327
+msgid "Russian"
+msgstr "Russo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:328
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:328
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:328
+msgid "S-Video-1"
+msgstr "S-Video-1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:329
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:329
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:329
+msgid "S-Video-2"
+msgstr "S-Video-2"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:330
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:330
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:330
+msgid "SRS 2.0"
+msgstr "SRS 2.0"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:331
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:331
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:331
+msgid "SRS 2.1"
+msgstr "SRS 2.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:332
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:332
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:332
+msgid "SRS 3.1"
+msgstr "SRS 3.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:333
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:333
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:333
+msgid "SRS 4.1"
+msgstr "SRS 4.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:334
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:334
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:334
+msgid "SRS 5.1"
+msgstr "SRS 5.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:335
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:335
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:335
+msgid "SRS 6.1"
+msgstr "SRS 6.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:336
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:336
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:336
+msgid "SRS 7.1"
+msgstr "SRS 7.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:337
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:337
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:337
+msgid "STK"
+msgstr "STK"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:338
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:338
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:338
+msgid "STMicroelectronics"
+msgstr "STMicroelectronics"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:339
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:339
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:339
+msgid "Sage"
+msgstr "Sage"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:340
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:340
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:340
+msgid "Samsung"
+msgstr "Samsung"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:341
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:341
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:341
+msgid "Serbian"
+msgstr "Sérvio"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:342
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:342
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:342
+msgid "Side L/R"
+msgstr "Lateral E/D"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:343
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:343
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:343
+msgid "Silicon Image"
+msgstr "Silicon Image"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:344
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:344
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:344
+msgid "Silicon Optics"
+msgstr "Silicon Optics"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:345
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:345
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:345
+msgid "Slovak"
+msgstr "Eslovaco"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:346
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:346
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:346
+msgid "Slovenian"
+msgstr "Esloveno"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:347
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:347
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:347
+msgid "SmartASIC"
+msgstr "SmartASIC"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:348
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:348
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:348
+msgid "Spanish"
+msgstr "Espanhol"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:349
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:349
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:349
+msgid "Speaker off/Audio not supported"
+msgstr "Alto-falante desligado/Áudio não suportado"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:350
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:350
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:350
+msgid "Sports"
+msgstr "Esportes"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:351
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:351
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:351
+msgid "Squeeze mode"
+msgstr "Modo comprimido"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:352
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:352
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:352
+msgid "Standard/Default mode"
+msgstr "Modo padrão"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:353
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:353
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:353
+msgid "Standard/Default mode with intermediate power consumption"
+msgstr "Modo padrão com consumo intermediário de energia"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:354
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:354
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:354
+msgid "Standard/Default mode with low power consumption"
+msgstr "Modo padrão com baixo consumo de energia"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:355
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:355
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:355
+msgid "Stereo"
+msgstr "Estéreo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:356
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:356
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:356
+msgid "Stereo expanded"
+msgstr "Estéreo expandido"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:357
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:357
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:357
+msgid "Store current settings in the monitor"
+msgstr "Armazenar configurações atuais no monitor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:358
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:358
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:358
+msgid "Sub-pixel layout not defined"
+msgstr "Layout de subpixel não definido"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:359
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:359
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:359
+msgid "Swedish"
+msgstr "Sueco"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:360
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:360
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:360
+msgid "THX 2.0"
+msgstr "THX 2.0"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:361
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:361
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:361
+msgid "THX 2.1"
+msgstr "THX 2.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:362
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:362
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:362
+msgid "THX 3.1"
+msgstr "THX 3.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:363
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:363
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:363
+msgid "THX 4.1"
+msgstr "THX 4.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:364
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:364
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:364
+msgid "THX 5.1"
+msgstr "THX 5.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:365
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:365
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:365
+msgid "THX 6.1"
+msgstr "THX 6.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:366
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:366
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:366
+msgid "THX 7.1"
+msgstr "THX 7.1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:367
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:367
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:367
+msgid "THine Electronics"
+msgstr "THine Electronics"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:368
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:368
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:368
+msgid "Texas Instruments"
+msgstr "Texas Instruments"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:369
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:369
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:369
+msgid "Thai"
+msgstr "Tailandês"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:370
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:370
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:370
+msgid "Topro"
+msgstr "Topro"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:371
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:371
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:371
+msgid "Trident"
+msgstr "Trident"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:372
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:372
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:372
+msgid "Trumpion"
+msgstr "Trumpion"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:373
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:373
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:373
+msgid "Tuner-1"
+msgstr "Sintonizador-1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:374
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:374
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:374
+msgid "Tuner-2"
+msgstr "Sintonizador-2"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:375
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:375
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:375
+msgid "Tuner-3"
+msgstr "Sintonizador-3"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:376
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:376
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:376
+msgid "Turkish"
+msgstr "Turco"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:377
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:377
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:377
+msgid "Ukranian"
+msgstr "Ucraniano"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:378
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:378
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:378
+msgid "Underscan"
+msgstr "Subvarredura"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:379
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:379
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:379
+msgid "Unmute the audio"
+msgstr "Reativar o áudio"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:380
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:380
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:380
+msgid "User 1"
+msgstr "Usuário 1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:381
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:381
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:381
+msgid "User 2"
+msgstr "Usuário 2"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:382
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:382
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:382
+msgid "User 3"
+msgstr "Usuário 3"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:383
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:383
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:383
+msgid "User defined"
+msgstr "Definido pelo usuário"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:384
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:384
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:384
+msgid "VGA-1"
+msgstr "VGA-1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:385
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:385
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:385
+msgid "VGA-2"
+msgstr "VGA-2"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:386
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:386
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:386
+msgid "Variable"
+msgstr "Variável"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:387
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:387
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:387
+msgid "Vietnamese"
+msgstr "Vietnamita"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:388
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:388
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:388
+msgid "Welltrend"
+msgstr "Welltrend"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:389
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:389
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:389
+msgid "Widescreen"
+msgstr "Tela ampla"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:390
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:390
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:390
+msgid "Window 1 selected"
+msgstr "Janela 1 selecionada"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:391
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:391
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:391
+msgid "Window 2 selected"
+msgstr "Janela 2 selecionada"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:392
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:392
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:392
+msgid "Window 3 selected"
+msgstr "Janela 3 selecionada"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:393
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:393
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:393
+msgid "Window 4 selected"
+msgstr "Janela 4 selecionada"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:394
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:394
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:394
+msgid "Window 5 selected"
+msgstr "Janela 5 selecionada"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:395
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:395
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:395
+msgid "Window 6 selected"
+msgstr "Janela 6 selecionada"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:396
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:396
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:396
+msgid "Window 7 selected"
+msgstr "Janela 7 selecionada"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:397
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:397
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:397
+msgid "Write only value to turn off display"
+msgstr "Valor somente de escrita para desligar o monitor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:398
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:398
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:398
+msgid "Zoom mode"
+msgstr "Modo zoom"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/mccs_strings.py:399
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/mccs_strings.py:399
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/mccs_strings.py:399
+msgid "sRGB"
+msgstr "sRGB"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/widgets.py:125
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:438
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:649
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/widgets.py:125
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:345
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:548
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/widgets.py:125
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:345
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:548
+msgid "Apply"
+msgstr "Aplicar"
+
+#. noqa: E402
+#. noqa: E402
+#. noqa: E402
+#. noqa: E402
+#. noqa: E402
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:30
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:30
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:30
+msgid "DDC profile (*.json)"
+msgstr "Perfil DDC (*.json)"
+
+#. Title widget: app name + current monitor name as subtitle (the latter
+#. is the only on-screen monitor identity when there is a single display).
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:35
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:65
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:708
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:35
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:61
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:607
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:35
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:61
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:607
+msgid "External Monitor Settings"
+msgstr "Ajustes para monitor externo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:75
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:71
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:71
+msgid "Refresh"
+msgstr "Atualizar"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:108
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:104
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:104
+msgid "Export configuration…"
+msgstr "Exportar configuração…"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:109
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:105
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:105
+msgid "Import configuration…"
+msgstr "Importar configuração…"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:111
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:107
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:107
+msgid "About"
+msgstr "Sobre"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:125
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:121
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:121
+msgid "Reading monitor…"
+msgstr "Lendo monitor…"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:130
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:183
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:126
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:179
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:126
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:179
+msgid "No external monitor found"
+msgstr "Nenhum monitor externo encontrado"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:167
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:163
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:163
+msgid "ddcutil not found"
+msgstr "ddcutil não encontrado"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:167
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:163
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:163
+msgid "Install ddcutil to control monitors."
+msgstr "Instale o ddcutil para controlar monitores."
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:185
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:181
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:181
+msgid ""
+"This app adjusts external monitors — the ones plugged in with a cable (HDMI, DisplayPort, DVI or VGA). It controls them through that cable, just like the buttons on the monitor itself, so a laptop's built-in screen cannot be adjusted here.\n"
+"\n"
+"If you do have an external monitor connected, open its on-screen menu using the buttons on the monitor and turn on the setting called “DDC/CI”, then press Refresh. Some docks, adapters or switch boxes can also block this connection."
+msgstr ""
+"Este aplicativo ajusta monitores externos — aqueles ligados por um cabo (HDMI, DisplayPort, DVI ou VGA). Ele controla o monitor através desse cabo, da mesma forma que os botões do próprio monitor, por isso a tela embutida de um notebook não pode ser ajustada aqui.\n"
+"\n"
+"Se você tem um monitor externo conectado, abra o menu dele usando os botões do monitor e ative a opção chamada “DDC/CI”; depois clique em Atualizar. Algumas docks, adaptadores ou chaveadores (KVM) também podem bloquear essa comunicação."
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:201
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:197
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:197
+msgid "Could not read monitors"
+msgstr "Não foi possível ler os monitores"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:355
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:286
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:286
+msgid "More monitor settings"
+msgstr "Mais ajustes do monitor"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:383
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:306
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:306
+msgid ""
+"These settings control the monitor directly, with more access than its own "
+"buttons. A few advanced options — and custom commands — can leave the screen"
+" wrong in a way that is hard to undo, and in rare cases can damage the "
+"monitor permanently. Change only the settings you understand."
+msgstr ""
+"Estas opções controlam o monitor diretamente, com mais acesso do que os "
+"botões dele. Algumas opções avançadas — e os comandos personalizados — podem"
+" deixar a tela com um defeito difícil de reverter e, em casos raros, "
+"danificar o monitor de forma permanente. Altere apenas as opções que você "
+"entende."
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:398
+msgid "Loading the other settings…"
+msgstr "Carregando as outras configurações…"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:400
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:320
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:320
+msgid "Hide advanced settings"
+msgstr "Ocultar configurações avançadas"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:401
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:320
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:320
+msgid "Show advanced settings"
+msgstr "Mostrar configurações avançadas"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:423
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:330
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:330
+msgid "Custom controls"
+msgstr "Controles personalizados"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:425
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:332
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:332
+msgid ""
+"For advanced users: send a command straight to the monitor using a feature "
+"code, for example a feature specific to your monitor's maker."
+msgstr ""
+"Para usuários avançados: envia um comando direto ao monitor usando o código "
+"de um recurso, por exemplo um recurso específico do fabricante do seu "
+"monitor."
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:436
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:343
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:343
+msgid "Remove"
+msgstr "Remover"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:446
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:353
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:353
+msgid "Add custom control…"
+msgstr "Adicionar controle personalizado…"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:463
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:370
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:370
+#, python-brace-format
+msgid "{label} failed: {error}"
+msgstr "{label} falhou: {error}"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:467
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:374
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:374
+#, python-brace-format
+msgid "Applied {label}"
+msgstr "{label} aplicado"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:478
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:385
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:385
+msgid "Feature code (hex), e.g. E1"
+msgstr "Código do recurso (hex), ex.: E1"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:479
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:386
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:386
+msgid "Value, e.g. 0x03 or 3"
+msgstr "Valor, ex.: 0x03 ou 3"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:480
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:387
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:387
+msgid "Label"
+msgstr "Rótulo"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:485
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:392
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:392
+msgid "Add custom control"
+msgstr "Adicionar controle personalizado"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:487
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:746
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:394
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:645
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:394
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:645
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:488
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:395
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:395
+msgid "Add"
+msgstr "Adicionar"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:500
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:407
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:407
+#, python-brace-format
+msgid "Invalid input: {error}"
+msgstr "Entrada inválida: {error}"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:534
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:441
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:441
+#, python-brace-format
+msgid "Set {code} failed: {error}"
+msgstr "Falha ao definir {code}: {error}"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:549
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:456
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:456
+#, python-brace-format
+msgid "Applied {code}"
+msgstr "{code} aplicado"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:551
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:458
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:458
+#, python-brace-format
+msgid "Apply {code} failed: {error}"
+msgstr "Falha ao aplicar {code}: {error}"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:563
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:466
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:466
+msgid "Export configuration"
+msgstr "Exportar configuração"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:614
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:517
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:517
+#, python-format
+msgid "Exported %d setting"
+msgid_plural "Exported %d settings"
+msgstr[0] "%d configuração exportada"
+msgstr[1] "%d configurações exportadas"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:624
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:523
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:523
+msgid "Import configuration"
+msgstr "Importar configuração"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:645
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:544
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:544
+msgid "Different monitor"
+msgstr "Monitor diferente"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:646
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:545
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:545
+#, python-brace-format
+msgid "Profile was saved for {saved}, current is {current}. Apply anyway?"
+msgstr ""
+"O perfil foi salvo para {saved}, o atual é {current}. Aplicar mesmo assim?"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:672
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:571
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:571
+#, python-format
+msgid "Imported %d setting"
+msgid_plural "Imported %d settings"
+msgstr[0] "%d configuração importada"
+msgstr[1] "%d configurações importadas"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:685
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:584
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:584
+msgid "Reset all monitor settings to factory defaults?"
+msgstr ""
+"Redefinir todas as configurações do monitor para os padrões de fábrica?"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:686
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:585
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:585
+msgid "Restore"
+msgstr "Restaurar"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:703
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:602
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:602
+msgid "Factory defaults restored"
+msgstr "Padrões de fábrica restaurados"
+
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/src/big_ddcgui/window.py:712
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/pkg/big-ddcgui/usr/lib/python3.14/site-packages/big_ddcgui/window.py:611
+#: /mnt/OldRoot/@home/bruno/codigo-pacotes/big-ddcgui/pkgbuild/src/big-ddcgui/src/big_ddcgui/window.py:611
+msgid "Adjust an external monitor's settings over DDC/CI, using ddcutil."
+msgstr ""
+"Ajuste as configurações de um monitor externo via DDC/CI, usando o ddcutil."

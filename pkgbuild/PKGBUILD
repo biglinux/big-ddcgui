@@ -1,0 +1,96 @@
+pkgname=big-ddcgui
+pkgdesc="GTK4/Adwaita front-end for ddcutil monitor control over DDC/CI"
+
+depends=(
+	'bash'
+	'gtk4'
+	'libadwaita'
+	'python'
+	'python-gobject'
+	'ddcutil'
+	'hicolor-icon-theme'
+)
+makedepends=(
+	'python-build'
+	'python-installer'
+	'python-uv-build'
+	'python-wheel'
+	'gettext'
+)
+
+pkgver=$(date +%y.%m.%d)
+pkgrel=$(date +%H%M)
+
+arch=('any')
+license=('GPL-2.0-or-later')
+url="https://github.com/biglinux/${pkgname}"
+
+# Build from the local checkout when invoked inside the project tree (parent of
+# pkgbuild/ has pyproject.toml + src/big_ddcgui). Otherwise clone the published
+# source for clean rebuilds.
+_local_root="${startdir}/.."
+if [ -f "${_local_root}/pyproject.toml" ] && [ -d "${_local_root}/src/big_ddcgui" ]; then
+	_use_local_source=1
+	source=()
+	md5sums=()
+else
+	_use_local_source=0
+	source=("git+${url}.git")
+	md5sums=('SKIP')
+fi
+
+prepare() {
+	if [ "${_use_local_source}" = 1 ]; then
+		rm -rf "${srcdir:?}/${pkgname}"
+		mkdir -p "${srcdir}/${pkgname}"
+		# Copy only what the wheel build + package() needs (pkgbuild/ lives
+		# inside the project root, so a blind copy would self-recurse).
+		local _item
+		for _item in src usr po pyproject.toml README.md; do
+			if [ -e "${_local_root}/${_item}" ]; then
+				cp -a "${_local_root}/${_item}" "${srcdir}/${pkgname}/"
+			fi
+		done
+		find "${srcdir}/${pkgname}" \
+			\( -type d -name __pycache__ -o \
+			   -type d -name .mypy_cache -o \
+			   -type d -name .pytest_cache -o \
+			   -type d -name .ruff_cache -o \
+			   -type d -name '*.egg-info' -o \
+			   -type f -name '*.pyc' \) -prune -exec rm -rf {} +
+		msg2 "Building ${pkgname} from local checkout: ${_local_root}"
+	else
+		msg2 "Building ${pkgname} from upstream git: ${url}"
+	fi
+}
+
+build() {
+	cd "${srcdir}/${pkgname}" || return 1
+	python -m build --wheel --no-isolation --skip-dependency-check
+}
+
+package() {
+	cd "${srcdir}/${pkgname}" || return 1
+
+	# Python package -> /usr/lib/pythonX.Y/site-packages (recommended, Nix-compatible).
+	python -m installer --destdir="${pkgdir}" dist/*.whl
+
+	# Replace the version-pinned console script the wheel generates with the
+	# resilient launcher (survives a system Python upgrade; see usr/bin/big-ddcgui).
+	install -Dm755 usr/bin/big-ddcgui "${pkgdir}/usr/bin/big-ddcgui"
+
+	# Desktop entry + icon.
+	install -Dm644 usr/share/applications/org.biglinux.DdcMonitor.desktop \
+		"${pkgdir}/usr/share/applications/org.biglinux.DdcMonitor.desktop"
+	install -Dm644 usr/share/icons/hicolor/scalable/apps/org.biglinux.DdcMonitor.svg \
+		"${pkgdir}/usr/share/icons/hicolor/scalable/apps/org.biglinux.DdcMonitor.svg"
+
+	# Translations: compile po/*.po -> /usr/share/locale/<lang>/LC_MESSAGES.
+	local po lang
+	for po in po/*.po; do
+		[ -e "$po" ] || continue
+		lang="$(basename "${po%.po}")"
+		install -dm755 "${pkgdir}/usr/share/locale/${lang}/LC_MESSAGES"
+		msgfmt "$po" -o "${pkgdir}/usr/share/locale/${lang}/LC_MESSAGES/big-ddcgui.mo"
+	done
+}

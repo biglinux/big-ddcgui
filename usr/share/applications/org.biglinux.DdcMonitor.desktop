@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=External Monitor Settings
+Name[pt_BR]=Ajustes para monitor externo
+GenericName=Monitor Settings
+GenericName[pt_BR]=Configurações do Monitor
+Comment=Adjust an external monitor's brightness, color and inputs over DDC/CI
+Comment[pt_BR]=Ajuste brilho, cor e entradas de um monitor externo via DDC/CI
+Exec=big-ddcgui
+Icon=org.biglinux.DdcMonitor
+Terminal=false
+Categories=Settings;HardwareSettings;GTK;
+Keywords=monitor;external;brightness;contrast;ddc;ddcutil;display;vcp;
+Keywords[pt_BR]=monitor;externo;brilho;contraste;ddc;ddcutil;tela;vcp;
+StartupNotify=true

@@ -1,0 +1,11 @@
+Display 1
+   I2C bus:          /dev/i2c-14
+   DRM connector:    card2-DP-2
+   drm_connector_id: 0
+   Monitor:          SUE:SFPCB27180QHD:0000000000000
+
+Display 2
+   I2C bus:          /dev/i2c-7
+   DRM connector:    card2-HDMI-A-1
+   drm_connector_id: 1
+   Monitor:          DEL:U2415:7MT0184E1ABC

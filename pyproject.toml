@@ -1,0 +1,62 @@
+[project]
+name = "big-ddcgui"
+version = "0.1.0"
+description = "GTK4/Adwaita front-end for ddcutil monitor control over DDC/CI"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "GPL-2.0-or-later"
+authors = [{ name = "BigLinux Team", email = "biglinux@biglinux.com.br" }]
+classifiers = [
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Hardware",
+]
+# GI bindings are declared so Nix (buildPythonApplication) resolves them from
+# nixpkgs (pygobject3). On Arch/BigLinux they are satisfied by the native
+# `python-gobject` pacman package — never installed from PyPI at runtime.
+dependencies = ["PyGObject"]
+
+[project.gui-scripts]
+big-ddcgui = "big_ddcgui.app:main"
+
+[project.urls]
+Homepage = "https://github.com/biglinux/big-ddcgui"
+
+[build-system]
+requires = ["uv_build"]
+build-backend = "uv_build"
+
+[tool.uv-build]
+package-dir = "src"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "S", "C90", "SIM"]
+ignore = ["S101"]  # asserts used for internal invariants
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[tool.mypy]
+python_version = "3.11"
+mypy_path = "src"
+strict = true
+warn_return_any = false  # gi.repository.* resolves to Any
+
+[[tool.mypy.overrides]]
+module = "gi.*"
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

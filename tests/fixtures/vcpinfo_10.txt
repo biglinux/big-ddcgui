@@ -1,0 +1,5 @@
+VCP code 10: Brightness
+   Increase/decrease the brightness of the image.
+   MCCS versions: 2.0, 2.1, 3.0, 2.2
+   ddcutil feature subsets: PROFILE, COLOR
+   Attributes: Read Write, Continuous (normal)

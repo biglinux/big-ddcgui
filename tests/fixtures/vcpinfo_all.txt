@@ -1,0 +1,27 @@
+VCP code 10: Brightness
+   Increase/decrease the brightness of the image.
+   MCCS versions: 2.0, 2.1, 3.0, 2.2
+   ddcutil feature subsets: PROFILE, COLOR
+   Attributes: Read Write, Continuous (normal)
+VCP code 60: Input Source
+   Selects active video source
+   MCCS versions: 2.0, 2.1, 3.0, 2.2
+   ddcutil feature subsets: 
+   Attributes (v2.0): Read Write, Non-Continuous (simple)
+   Attributes (v2.1): Read Write, Non-Continuous (simple)
+   Attributes (v3.0): Read Write, Table (normal)
+   Attributes (v2.2): Read Write, Non-Continuous (simple)
+VCP code 62: Audio speaker volume
+   Adjusts speaker volume
+   MCCS versions: 2.0, 2.1, 3.0, 2.2
+   ddcutil feature subsets: AUDIO
+   Attributes (v2.0): Read Write, Continuous (normal)
+   Attributes (v2.1): Read Write, Continuous (normal)
+   Attributes (v3.0): Read Write, Non-Continuous with continuous subrange
+   Attributes (v2.2): Read Write, Non-Continuous with continuous subrange
+VCP code AC: Horizontal frequency
+   Horizontal sync signal frequency as determined by the display
+   MCCS versions: 2.0, 2.1, 3.0, 2.2
+   ddcutil feature subsets: 
+   Attributes: Read Only, Continuous (complex)
+VCP code e1: Reserved for manufacturer use
